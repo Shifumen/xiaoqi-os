@@ -1,0 +1,3 @@
+6a88ada00bb6ccad3b36f205d4b0bda997812fbf1fb94d637d7854e04a4a9b6d  XiaoQi-Setup.exe
+e69097f5c4b56b7868eb3ef4329e00086598ebf4d6da36b744fed92d25c7ef1c  stable/XiaoQi.exe
+a1fb0f3a15408006c821a243a49c5109a914861e2f6dff44dd756fd7bf586447  stable/release.txt
